@@ -29,4 +29,4 @@ Data vector can be converted to **Math .NET Numerics** **Vector<double>** class.
 2. Point wise mathematical operations
 All of them are exposed by the **Math .NET Numerics** **Vector<double>** class
 
-`var numericVector = new DataVector(objectsCollection, featureNames).NumericVector;`
+`var numericVector = new DataVector(collection, features).NumericVector;`
