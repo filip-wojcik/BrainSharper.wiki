@@ -40,14 +40,16 @@ For more information about about the **Vector<T>** class properties and operatio
 
 You cannot modify values inside the data vector, but you can apply transformations, that will return copies of the original vector. You can do this in several ways:
 
-Given example vector:
+Given an example vector:
 
 Col1 | Col2 | Col3
 ---- | -----|-------
 "aa" |  50  | "bb"
 
 `
-var vector = new DataVector(new [] { "Col1", "Col2", "Col3" }, new object [] { "aa", 50, "bb" });
+var vector = new DataVector(
+   new [] { "Col1", "Col2", "Col3" }, 
+   new object [] { "aa", 50, "bb" });
 `
 
 1. Change by index:
