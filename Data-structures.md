@@ -52,16 +52,16 @@ var vector = new DataVector(new [] { "Col1", "Col2", "Col3" }, new object [] { "
 
 1. Change by index:
 
-  `var newVector = vector.Set(0, "AAA");`
+ `var newVector = vector.Set(0, "AAA");`
 
 2. Change by feature name:
 
-  `var newVector = vector.Set("Col1", "AAA");`
+ `var newVector = vector.Set("Col1", "AAA");`
 
 3. Change all vector member wise by index 
 
-  `var newVector = vector.MemberwiseSet((int idx, object val) => val.ToString());`
+ `var newVector = vector.MemberwiseSet((int idx, object val) => val.ToString());`
 
 4. Change all vector member wise by feature name
 
-  `var newVector = vector.MemberwiseSet((string name, object val) => DoJob(name, val));`
+ `var newVector = vector.MemberwiseSet((string name, object val) => DoJob(name, val));`
