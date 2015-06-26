@@ -1,6 +1,6 @@
 # Intro
 
-BrainSharper is a machine learning project, that is supposed to be a easy to learn and use tool for C#/.NET developers/data analysts. Many great machine learning tools/libraries exist in different languages (WEKA in Java, SciKitLearn in Python, Caret in R), but in .NET there are still not too many of them (e.g. Accord Machine Learning).
+BrainSharper is a machine learning project, that is supposed to be a easy-to-learn and easy-to-use tool for .NET developers/data analysts. Many great machine learning tools/libraries exist in different languages (WEKA in Java, SciKitLearn in Python, Caret in R), but in .NET there are still not too many of them (e.g. Accord Machine Learning).
 
 Below you can find core BrainSharper principles, that I was trying to use, during a development:
 
