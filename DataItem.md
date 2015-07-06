@@ -27,8 +27,9 @@ Col3 |
 Data items list can be obtained from the DataVector easily using the **DataItems** property
 
 `
-var myVector = new Vector(new [] {1, 2, 3});
-`
-`
 var dataItems = myVector.DataItems;
 `
+
+## Use cases
+
+Data items can be usefull when it comes to feature co-occurece analysis and processing each vector element separately.
